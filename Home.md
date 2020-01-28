@@ -1,4 +1,4 @@
-Welcome to the FullPageOS wiki!
+Welcome to the ElectricSheepPi wiki!
 [Frequently Asked Questions](https://github.com/guysoft/ElectricSheepPi/wiki/FAQ)
 --------------------------------------------------------------------------
 
